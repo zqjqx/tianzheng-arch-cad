@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+.cad-checkpoints/
+t3_preview_png/
